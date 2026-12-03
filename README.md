@@ -18,7 +18,11 @@ The first cell installs a ready-made AGAMA wheel from this repository's
 
 ## Run locally
 
-Install AGAMA following its [INSTALL](https://github.com/GalacticDynamics-Oxford/Agama/blob/master/INSTALL) notes, then
+Install AGAMA from ready-made wheels (no compiler needed) following the
+[sdsg-agama](https://github.com/vasilybelokurov/sdsg-agama) guides:
+[Windows and macOS](https://github.com/vasilybelokurov/sdsg-agama/blob/main/GUIDE.md),
+[Linux](https://github.com/vasilybelokurov/sdsg-agama/blob/main/GUIDE_LINUX.md).
+On other systems, build it following AGAMA's [INSTALL](https://github.com/GalacticDynamics-Oxford/Agama/blob/master/INSTALL) notes. Then
 
 ```bash
 pip install -r requirements.txt jupyter pytest nbmake
